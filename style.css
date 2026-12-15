@@ -24,17 +24,8 @@ h1 span{color:#0066bc}
 .pill{display:inline-flex;gap:21px;align-items:center;padding:12px 24px;background:#0064c6;color:white;font-weight:550;border-radius:50px;margin-top:32px}
 .pill span{font-size:20px;line-height:1}
 .pill:hover{background:#004fa1}
-.device{justify-self:center;width:clamp(246px,22vw,309px);container-type:inline-size;aspect-ratio:0.495;background:#090f14;padding:8px;border-radius:16% / 8%;border:3px solid #466579;box-shadow:inset 1px 1px 2px #c0d8e5,0 36px 50px -20px #08456880,0 7px 14px #05395d26}
-.screen{position:relative;height:100%;border-radius:14% / 7%;color:white;background:#094778 url(assets/reef.png) center/cover;font-size:5cqw}
-.island,.bar{position:absolute;background:#050709;top:2%;left:33%;width:34%;height:5%;border-radius:30px}
-.bar{top:97.7%;left:32%;width:36%;height:.65%;background:white}
-.status{display:flex;justify-content:space-between;align-items:center;padding:5% 8%}
-.status svg{width:19%}
-.card{position:absolute;bottom:7%;left:5%;width:90%;background:#f4fbffed;border:1px solid #ffffffc9;border-radius:8cqw;color:#0d3855;padding:6%;font-size:4.8cqw;backdrop-filter:blur(10px)}
-.card small{color:#076bbe;font-weight:600;font-size:4.6cqw}
-.card strong{display:block;font-size:10cqw;letter-spacing:-.04em;line-height:1.25;margin:3% 0 0}
-.metrics{margin-top:7%;padding-top:6%;border-top:1px solid #bdd7e4;display:flex;justify-content:space-between;font-size:4.2cqw;color:#416480}
-.metrics b{display:block;font-size:5.4cqw;color:#0d3855}
+.device{justify-self:center;width:clamp(246px,22vw,309px);align-self:center;background:#090f14;padding:8px;border-radius:16% / 8%;border:3px solid #466579;box-shadow:inset 1px 1px 2px #c0d8e5,0 36px 50px -20px #08456880,0 7px 14px #05395d26}
+.device img{display:block;width:100%;height:auto;border-radius:14% / 6.44%}
 .features{padding:90px 0}
 .features h2{font-size:clamp(34px,4vw,54px)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:7%;margin:52px 0}
