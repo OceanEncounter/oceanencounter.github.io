@@ -1,9 +1,9 @@
 const tour = document.querySelector('#tour');
 const views = [
-  ['explore', 'What did you spot?', 'Browse reef fish, turtles and rays by photo, or search by name. Tap the plus sign to log a sighting.', 'Explore showing marine life categories and a photo grid of six species.'],
-  ['dive', 'Log the little details.', 'Three turtles or just one? Keep a count for each species alongside your dive site, gear and notes.', 'A dive at Blue Hole in Dahab with five species and their counts.'],
-  ['sessions', 'Go back to that day.', 'Look through your dives by date. A row of photos brings back the animals you saw together.', 'Memories organized by date, with a row of sightings for each session.'],
-  ['species', 'Build your species list.', 'See every species you’ve logged in color. The ones you have yet to spot are waiting in gray.', 'The Species view separates ten recorded species from those not yet seen.']
+  ['species', 'Watch your collection grow.', 'Add a sighting to bring a species photo to life in color.', 'The Species view shows ten species in color and the rest in gray.'],
+  ['explore', 'What did you spot?', 'Find a match by photo, from a tiny mandarin dragonet to a humpback whale.', 'Explore with marine life photos, filters and sighting counts.'],
+  ['sessions', 'Back to that day.', 'Revisit a date in Memories to see all the species you spotted together.', 'Memories organized by date, with a row of sightings for each session.'],
+  ['dive', 'A few more details.', 'Want to remember the dive, too? Add the site, depth or a note.', 'A dive at Blue Hole in Dahab with five species and their counts.']
 ];
 
 async function loadView([name, heading, description, alt]) {
